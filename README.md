@@ -4,7 +4,7 @@ I'm a final-year networking and systems administration student in Sweden. I buil
 
 ## Experience
 
-I help run a nonprofit student ISP with around 800 members, where I handle operations, budgeting, support and network equipment. In my lab I build enterprise-style environments to turn theory into practical skills.
+I run a nonprofit student ISP with around 800 members, where I handle system operations, budgeting, support and network equipment. In my lab I build enterprise-style environments to turn theory into practical skills.
 
 ## Homelab
 
