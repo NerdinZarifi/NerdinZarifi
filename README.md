@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Nerdin
 
-<!--
-**NerdinZarifi/NerdinZarifi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a final-year networking and systems administration student in Sweden. I build infrastructure where networking, security and virtualization work together. I'm aiming for a role in network engineering, DevOps or IT architecture.
 
-Here are some ideas to get you started:
+## Experience
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I help run a nonprofit student ISP with around 800 members, where I handle operations, budgeting, support and network equipment. In my lab I build enterprise-style environments to turn theory into practical skills.
+
+## Homelab
+
+I run my homelab like a production environment, with segmented networks, firewalling, VPN access, virtualization and self-hosted services. It's where I try new tools, break things and practice the operational discipline used in professional IT.
+
+## Knowledge
+
+Routing and switching (OSPF, VLANs, ACLs, NAT), network segmentation, firewalls and VPNs, Linux and Windows administration, virtualization and storage, information security and IT forensics
+
+**Currently learning:** Git, Ansible, Docker, Terraform, monitoring, SIEM/IDPS and Azure/AWS.
+
+**Certifications:** Cisco CCNA 1–3, Cisco Network Security, Cisco CyberOps
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/nerdin-zarifi-bb99ba265/)
